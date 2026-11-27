@@ -2,7 +2,7 @@
 Contributors: okvee
 Donate link: https://github.com/sponsors/Rundiz-WP
 Tags: bootstrap
-Tested up to: 7.1
+Tested up to: 7.2
 Requires at least: 6.1
 Requires PHP: 8.0
 Stable Tag: 1.0.4
@@ -35,7 +35,7 @@ Available blocks:
 * Comment form
 * Post navigation (display next, previous post)
 
-Tested up to PHP 8.5.
+Tested up to PHP 8.6.
 
 The original source code is on GitHub ( https://github.com/Rundiz-WP/rundizstrap-companion ). 
 It contains the original source of blocks before compile/build and blocks that are already built, the build tools via Node package (package.json).
