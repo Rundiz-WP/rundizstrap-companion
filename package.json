@@ -36,6 +36,6 @@
         "bootstrap-icons": "^1.13.1"
     },
     "devDependencies": {
-        "@wordpress/scripts": "^35.0.0"
+        "@wordpress/scripts": "^37.2.0"
     }
 }
