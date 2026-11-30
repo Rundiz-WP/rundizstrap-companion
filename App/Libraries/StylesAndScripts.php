@@ -115,7 +115,7 @@ if (!class_exists('\\RundizstrapCompanion\\App\\Libraries\\StylesAndScripts')) {
                 // you can remove some or all of the line below if you don't use it. ---------
                 // ace editor (code editor)
                 wp_register_style('rundizstrap_companion-handle-rd-settings-ace-editor-css', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/css/Admin/rd-settings-ace-editor.css', [], RUNDIZSTRAP_COMPANION_VERSION);
-                wp_register_script('rundizstrap_companion-handle-ace-editor-js', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/ace/ace.js', [], '1.43.6', false);
+                wp_register_script('rundizstrap_companion-handle-ace-editor-js', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/ace/ace.js', [], '1.45.2', false);
                 wp_register_script('rundizstrap_companion-handle-rd-settings-ace-editor-js', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/js/Admin/rd-settings-ace-editor.js', ['rundizstrap_companion-handle-ace-editor-js'], RUNDIZSTRAP_COMPANION_VERSION, true);
 
                 // media uploader
@@ -137,11 +137,11 @@ if (!class_exists('\\RundizstrapCompanion\\App\\Libraries\\StylesAndScripts')) {
         public function registerStylesAndScripts()
         {
             // CSS
-            wp_register_style('rundizstrap_companion-bootstrap-css', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap/css/bootstrap.min.css', [], '5.3.8');
-            wp_register_style('rundizstrap_companion-bootstrap-icons', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap-icons/css/bootstrap-icons.min.css', [], '1.13.1');
+            wp_register_style('rundizstrap_companion-bootstrap-css', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap/css/bootstrap.min.css', [], '5.3.9');
+            wp_register_style('rundizstrap_companion-bootstrap-icons', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap-icons/css/bootstrap-icons.min.css', [], '1.13.2');
 
             // JS
-            wp_register_script('rundizstrap_companion-bootstrap-js', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js', [], '5.3.8', true);
+            wp_register_script('rundizstrap_companion-bootstrap-js', plugin_dir_url(RUNDIZSTRAP_COMPANION_FILE) . 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js', [], '5.3.9', true);
         }// registerStylesAndScripts
 
 
