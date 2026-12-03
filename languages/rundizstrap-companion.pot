@@ -2,14 +2,14 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: RundizStrap Companion 1.0.4\n"
+"Project-Id-Version: RundizStrap Companion 1.0.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rundizstrap-companion\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-16T17:09:47+07:00\n"
+"POT-Creation-Date: 2026-12-03T14:26:30+07:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: rundizstrap-companion\n"
@@ -62,9 +62,12 @@ msgid "RundizStrap Companion help"
 msgstr ""
 
 #: App/Controllers/Admin/Plugins.php:53
-#: blocks/bs-pagination/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-search/index.js:1
+#: blocks/bs-pagination/index.js:159
+#: blocks/bs-post-navigation-link/index.js:187
+#: blocks/bs-search/index.js:205
+#: blocks/bs-pagination/index.js:94
+#: blocks/bs-post-navigation-link/index.js:100
+#: blocks/bs-search/index.js:140
 msgid "Settings"
 msgstr ""
 
@@ -144,7 +147,8 @@ msgstr ""
 
 #: App/Controllers/Admin/Plugins/Upgrader.php:308
 #: blocks/bs-pagination/render.php:116
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:153
+#: blocks/bs-post-navigation-link/index.js:63
 msgid "Next"
 msgstr ""
 
@@ -175,17 +179,26 @@ msgid "Upload"
 msgstr ""
 
 #: App/Libraries/RundizSettings.php:989
-#: assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js:109
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:839
+#: blocks/bs-column/index.js:592
+#: blocks/bs-container/index.js:594
+#: blocks/bs-navbar-container/index.js:612
+#: blocks/bs-navbar-navigation/index.js:571
+#: blocks/bs-navbar-responsive-wrapper/index.js:682
+#: blocks/bs-navbar-toggler-button/index.js:559
+#: blocks/bs-post-navigation-link/index.js:756
+#: blocks/bs-row/index.js:576
+#: blocks/rundizstrap-companion-div/index.js:719
+#: blocks/bs-button/index.js:702
+#: blocks/bs-column/index.js:509
+#: blocks/bs-container/index.js:511
+#: blocks/bs-navbar-container/index.js:545
+#: blocks/bs-navbar-navigation/index.js:474
+#: blocks/bs-navbar-responsive-wrapper/index.js:592
+#: blocks/bs-navbar-toggler-button/index.js:477
+#: blocks/bs-post-navigation-link/index.js:624
+#: blocks/bs-row/index.js:493
+#: blocks/rundizstrap-companion-div/index.js:607
 msgid "Remove"
 msgstr ""
 
@@ -298,7 +311,8 @@ msgid "Save my name, email, and website in this browser for the next time I comm
 msgstr ""
 
 #: blocks/bs-comment-form/render.php:95
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:148
+#: blocks/bs-comment-form/index.js:74
 msgid "Comment"
 msgstr ""
 
@@ -312,17 +326,20 @@ msgid "This navigation is empty."
 msgstr ""
 
 #: blocks/bs-pagination/render.php:113
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:132
+#: blocks/bs-pagination/index.js:63
 msgid "Next »"
 msgstr ""
 
 #: blocks/bs-pagination/render.php:280
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:131
+#: blocks/bs-pagination/index.js:62
 msgid "« Previous"
 msgstr ""
 
 #: blocks/bs-pagination/render.php:283
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:153
+#: blocks/bs-post-navigation-link/index.js:63
 msgid "Previous"
 msgstr ""
 
@@ -341,622 +358,1009 @@ msgid "Previous"
 msgstr ""
 
 #: blocks/bs-post-navigation-link/render.php:67
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:185
+#: blocks/bs-navbar-navigation/index.js:77
 msgid "(no title)"
 msgstr ""
 
 #: blocks/bs-search/render.php:39
 #: blocks/bs-search/render.php:46
 #: blocks/bs-search/render.php:100
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:165
+#: blocks/bs-search/index.js:170
+#: blocks/bs-search/index.js:343
+#: blocks/bs-search/index.js:97
+#: blocks/bs-search/index.js:100
+#: blocks/bs-search/index.js:303
 msgid "Search"
 msgstr ""
 
-#: assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js:92
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
-msgid "Key"
-msgstr ""
-
-#: assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js:98
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
-msgid "Value"
-msgstr ""
-
-#: assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js:114
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
-msgid "Add attribute"
-msgstr ""
-
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:192
+#: blocks/bs-button/index.js:205
+#: blocks/bs-button/index.js:99
+#: blocks/bs-button/index.js:106
 msgid "Default"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:237
+#: blocks/bs-button/index.js:124
 msgid "Please add an href value when using <a>."
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:247
+#: blocks/bs-button/index.js:131
 msgid "Please ensure the CSS class list contains the Bootstrap class \"btn\"."
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-button/index.js:250
+#: blocks/bs-navbar-toggler-button/index.js:125
+#: blocks/bs-button/index.js:137
+#: blocks/bs-navbar-toggler-button/index.js:60
 msgid "Button Settings"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-button/index.js:257
+#: blocks/bs-button/index.js:263
+#: blocks/bs-navbar-container/index.js:144
+#: blocks/bs-navbar-container/index.js:150
+#: blocks/bs-button/index.js:145
+#: blocks/bs-button/index.js:150
+#: blocks/bs-navbar-container/index.js:91
+#: blocks/bs-navbar-container/index.js:96
 msgid "Tag Name"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:278
+#: blocks/bs-button/index.js:284
+#: blocks/bs-button/index.js:161
+#: blocks/bs-button/index.js:166
 msgid "Button text/HTML"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:289
+#: blocks/bs-button/index.js:169
 msgid "You can use text or HTML, e.g. <i class=\"bi bi-save\"></i> Save"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-button/index.js:293
+#: blocks/bs-post-navigation-link/index.js:243
+#: blocks/bs-button/index.js:176
+#: blocks/bs-post-navigation-link/index.js:152
 msgid "Link Attributes"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:301
+#: blocks/bs-button/index.js:307
+#: blocks/bs-button/index.js:185
+#: blocks/bs-button/index.js:190
 msgctxt "HTML attribute"
 msgid "Href"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:312
+#: blocks/bs-button/index.js:193
 msgid "Required when using <a>."
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:316
+#: blocks/bs-button/index.js:322
+#: blocks/rundizstrap-companion-div/index.js:264
+#: blocks/rundizstrap-companion-div/index.js:270
+#: blocks/bs-button/index.js:198
+#: blocks/bs-button/index.js:203
+#: blocks/rundizstrap-companion-div/index.js:188
+#: blocks/rundizstrap-companion-div/index.js:193
 msgctxt "HTML attribute"
 msgid "Role"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:330
+#: blocks/bs-button/index.js:337
+#: blocks/bs-post-navigation-link/index.js:265
+#: blocks/bs-post-navigation-link/index.js:273
+#: blocks/rundizstrap-companion-div/index.js:281
+#: blocks/rundizstrap-companion-div/index.js:288
+#: blocks/bs-button/index.js:210
+#: blocks/bs-button/index.js:216
+#: blocks/bs-post-navigation-link/index.js:173
+#: blocks/bs-post-navigation-link/index.js:180
+#: blocks/rundizstrap-companion-div/index.js:201
+#: blocks/rundizstrap-companion-div/index.js:207
 msgid "Tab index"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:356
+#: blocks/bs-button/index.js:236
 msgid "Button Attributes"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:371
+#: blocks/bs-button/index.js:378
+#: blocks/bs-button/index.js:252
+#: blocks/bs-button/index.js:258
 msgctxt "HTML attribute"
 msgid "Autofocus"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:385
+#: blocks/bs-button/index.js:392
+#: blocks/bs-button/index.js:264
+#: blocks/bs-button/index.js:270
 msgctxt "HTML attribute"
 msgid "Disabled"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:399
+#: blocks/bs-button/index.js:405
+#: blocks/bs-button/index.js:276
+#: blocks/bs-button/index.js:281
 msgid "Form ID"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:411
+#: blocks/bs-button/index.js:286
 msgid "ID of the form this button is associated with."
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:413
+#: blocks/bs-button/index.js:288
 msgid "Learn more"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:419
+#: blocks/bs-button/index.js:425
+#: blocks/bs-button/index.js:296
+#: blocks/bs-button/index.js:301
 msgid "Form enctype"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:434
+#: blocks/bs-button/index.js:440
+#: blocks/bs-button/index.js:309
+#: blocks/bs-button/index.js:314
 msgid "Form method"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:449
+#: blocks/bs-button/index.js:456
+#: blocks/bs-button/index.js:322
+#: blocks/bs-button/index.js:328
 msgid "Form novalidate"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:463
+#: blocks/bs-button/index.js:469
+#: blocks/bs-button/index.js:334
+#: blocks/bs-button/index.js:339
 msgid "Form target"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:474
+#: blocks/bs-button/index.js:342
 msgid "Target for form submission, e.g. _blank."
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:478
+#: blocks/bs-button/index.js:484
+#: blocks/bs-button/index.js:347
+#: blocks/bs-button/index.js:352
 msgctxt "Button name"
 msgid "Name"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:492
+#: blocks/bs-button/index.js:498
+#: blocks/bs-button/index.js:359
+#: blocks/bs-button/index.js:364
 msgctxt "Button type"
 msgid "Type"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
+#: blocks/bs-button/index.js:507
+#: blocks/bs-button/index.js:513
+#: blocks/bs-button/index.js:372
+#: blocks/bs-button/index.js:377
 msgctxt "Button value"
 msgid "Value"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:521
+#: blocks/bs-column/index.js:219
+#: blocks/bs-container/index.js:220
+#: blocks/bs-post-navigation-link/index.js:292
+#: blocks/bs-row/index.js:200
+#: blocks/rundizstrap-companion-div/index.js:325
+#: blocks/bs-button/index.js:386
+#: blocks/bs-column/index.js:155
+#: blocks/bs-container/index.js:156
+#: blocks/bs-post-navigation-link/index.js:198
+#: blocks/bs-row/index.js:137
+#: blocks/rundizstrap-companion-div/index.js:238
 msgid "Data and Aria Attributes"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:528
+#: blocks/bs-button/index.js:534
+#: blocks/bs-column/index.js:226
+#: blocks/bs-column/index.js:232
+#: blocks/bs-container/index.js:227
+#: blocks/bs-container/index.js:233
+#: blocks/bs-navbar-container/index.js:159
+#: blocks/bs-navbar-container/index.js:165
+#: blocks/bs-navbar-navigation/index.js:238
+#: blocks/bs-navbar-navigation/index.js:244
+#: blocks/bs-navbar-responsive-wrapper/index.js:195
+#: blocks/bs-navbar-responsive-wrapper/index.js:201
+#: blocks/bs-navbar-toggler-button/index.js:132
+#: blocks/bs-navbar-toggler-button/index.js:138
+#: blocks/bs-post-navigation-link/index.js:299
+#: blocks/bs-post-navigation-link/index.js:305
+#: blocks/bs-row/index.js:207
+#: blocks/bs-row/index.js:213
+#: blocks/rundizstrap-companion-div/index.js:332
+#: blocks/rundizstrap-companion-div/index.js:338
+#: blocks/bs-button/index.js:394
+#: blocks/bs-button/index.js:399
+#: blocks/bs-column/index.js:163
+#: blocks/bs-column/index.js:168
+#: blocks/bs-container/index.js:164
+#: blocks/bs-container/index.js:169
+#: blocks/bs-navbar-container/index.js:105
+#: blocks/bs-navbar-container/index.js:110
+#: blocks/bs-navbar-navigation/index.js:140
+#: blocks/bs-navbar-navigation/index.js:145
+#: blocks/bs-navbar-responsive-wrapper/index.js:129
+#: blocks/bs-navbar-responsive-wrapper/index.js:134
+#: blocks/bs-navbar-toggler-button/index.js:68
+#: blocks/bs-navbar-toggler-button/index.js:73
+#: blocks/bs-post-navigation-link/index.js:206
+#: blocks/bs-post-navigation-link/index.js:211
+#: blocks/bs-row/index.js:145
+#: blocks/bs-row/index.js:150
+#: blocks/rundizstrap-companion-div/index.js:246
+#: blocks/rundizstrap-companion-div/index.js:251
 msgid "Data attributes"
 msgstr ""
 
-#: blocks/bs-button/index.js:1
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-navbar-container/index.js:1
-#: blocks/bs-navbar-navigation/index.js:1
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
-#: blocks/bs-navbar-toggler-button/index.js:1
-#: blocks/bs-post-navigation-link/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:543
+#: blocks/bs-button/index.js:549
+#: blocks/bs-column/index.js:241
+#: blocks/bs-column/index.js:247
+#: blocks/bs-container/index.js:242
+#: blocks/bs-container/index.js:248
+#: blocks/bs-navbar-container/index.js:174
+#: blocks/bs-navbar-container/index.js:180
+#: blocks/bs-navbar-navigation/index.js:253
+#: blocks/bs-navbar-navigation/index.js:259
+#: blocks/bs-navbar-responsive-wrapper/index.js:210
+#: blocks/bs-navbar-responsive-wrapper/index.js:216
+#: blocks/bs-navbar-toggler-button/index.js:147
+#: blocks/bs-navbar-toggler-button/index.js:153
+#: blocks/bs-post-navigation-link/index.js:314
+#: blocks/bs-post-navigation-link/index.js:320
+#: blocks/bs-row/index.js:222
+#: blocks/bs-row/index.js:228
+#: blocks/rundizstrap-companion-div/index.js:347
+#: blocks/rundizstrap-companion-div/index.js:353
+#: blocks/bs-button/index.js:407
+#: blocks/bs-button/index.js:412
+#: blocks/bs-column/index.js:176
+#: blocks/bs-column/index.js:181
+#: blocks/bs-container/index.js:177
+#: blocks/bs-container/index.js:182
+#: blocks/bs-navbar-container/index.js:119
+#: blocks/bs-navbar-container/index.js:124
+#: blocks/bs-navbar-navigation/index.js:154
+#: blocks/bs-navbar-navigation/index.js:159
+#: blocks/bs-navbar-responsive-wrapper/index.js:142
+#: blocks/bs-navbar-responsive-wrapper/index.js:147
+#: blocks/bs-navbar-toggler-button/index.js:82
+#: blocks/bs-navbar-toggler-button/index.js:87
+#: blocks/bs-post-navigation-link/index.js:219
+#: blocks/bs-post-navigation-link/index.js:224
+#: blocks/bs-row/index.js:158
+#: blocks/bs-row/index.js:163
+#: blocks/rundizstrap-companion-div/index.js:259
+#: blocks/rundizstrap-companion-div/index.js:264
 msgid "Aria attributes"
 msgstr ""
 
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-button/index.js:823
+#: blocks/bs-column/index.js:576
+#: blocks/bs-container/index.js:578
+#: blocks/bs-navbar-container/index.js:596
+#: blocks/bs-navbar-navigation/index.js:555
+#: blocks/bs-navbar-responsive-wrapper/index.js:666
+#: blocks/bs-navbar-toggler-button/index.js:543
+#: blocks/bs-post-navigation-link/index.js:740
+#: blocks/bs-row/index.js:560
+#: blocks/rundizstrap-companion-div/index.js:703
+#: blocks/bs-button/index.js:684
+#: blocks/bs-column/index.js:491
+#: blocks/bs-container/index.js:493
+#: blocks/bs-navbar-container/index.js:527
+#: blocks/bs-navbar-navigation/index.js:456
+#: blocks/bs-navbar-responsive-wrapper/index.js:574
+#: blocks/bs-navbar-toggler-button/index.js:459
+#: blocks/bs-post-navigation-link/index.js:606
+#: blocks/bs-row/index.js:475
+#: blocks/rundizstrap-companion-div/index.js:589
+msgid "Key"
+msgstr ""
+
+#: blocks/bs-button/index.js:829
+#: blocks/bs-column/index.js:582
+#: blocks/bs-container/index.js:584
+#: blocks/bs-navbar-container/index.js:602
+#: blocks/bs-navbar-navigation/index.js:561
+#: blocks/bs-navbar-responsive-wrapper/index.js:672
+#: blocks/bs-navbar-toggler-button/index.js:549
+#: blocks/bs-post-navigation-link/index.js:746
+#: blocks/bs-row/index.js:566
+#: blocks/rundizstrap-companion-div/index.js:709
+#: blocks/bs-button/index.js:691
+#: blocks/bs-column/index.js:498
+#: blocks/bs-container/index.js:500
+#: blocks/bs-navbar-container/index.js:534
+#: blocks/bs-navbar-navigation/index.js:463
+#: blocks/bs-navbar-responsive-wrapper/index.js:581
+#: blocks/bs-navbar-toggler-button/index.js:466
+#: blocks/bs-post-navigation-link/index.js:613
+#: blocks/bs-row/index.js:482
+#: blocks/rundizstrap-companion-div/index.js:596
+msgid "Value"
+msgstr ""
+
+#. translators: %s: Comma-separated list of duplicate attribute names.
+#: blocks/bs-button/index.js:848
+#: blocks/bs-column/index.js:601
+#: blocks/bs-container/index.js:603
+#: blocks/bs-navbar-container/index.js:621
+#: blocks/bs-navbar-navigation/index.js:580
+#: blocks/bs-navbar-responsive-wrapper/index.js:691
+#: blocks/bs-navbar-toggler-button/index.js:568
+#: blocks/bs-post-navigation-link/index.js:765
+#: blocks/bs-row/index.js:585
+#: blocks/rundizstrap-companion-div/index.js:728
+#: blocks/bs-button/index.js:712
+#: blocks/bs-column/index.js:519
+#: blocks/bs-container/index.js:521
+#: blocks/bs-navbar-container/index.js:555
+#: blocks/bs-navbar-navigation/index.js:484
+#: blocks/bs-navbar-responsive-wrapper/index.js:602
+#: blocks/bs-navbar-toggler-button/index.js:487
+#: blocks/bs-post-navigation-link/index.js:634
+#: blocks/bs-row/index.js:503
+#: blocks/rundizstrap-companion-div/index.js:617
+#, js-format
+msgid "Duplicate attribute name: %s. Please use a unique attribute name."
+msgid_plural "Duplicate attribute names: %s. Please use unique attribute names."
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/bs-button/index.js:854
+#: blocks/bs-column/index.js:607
+#: blocks/bs-container/index.js:609
+#: blocks/bs-navbar-container/index.js:627
+#: blocks/bs-navbar-navigation/index.js:586
+#: blocks/bs-navbar-responsive-wrapper/index.js:697
+#: blocks/bs-navbar-toggler-button/index.js:574
+#: blocks/bs-post-navigation-link/index.js:771
+#: blocks/bs-row/index.js:591
+#: blocks/rundizstrap-companion-div/index.js:734
+#: blocks/bs-button/index.js:724
+#: blocks/bs-column/index.js:531
+#: blocks/bs-container/index.js:533
+#: blocks/bs-navbar-container/index.js:567
+#: blocks/bs-navbar-navigation/index.js:496
+#: blocks/bs-navbar-responsive-wrapper/index.js:614
+#: blocks/bs-navbar-toggler-button/index.js:499
+#: blocks/bs-post-navigation-link/index.js:646
+#: blocks/bs-row/index.js:515
+#: blocks/rundizstrap-companion-div/index.js:629
+msgid "Add attribute"
+msgstr ""
+
+#: blocks/bs-column/index.js:123
+#: blocks/bs-container/index.js:124
+#: blocks/bs-row/index.js:123
+#: blocks/rundizstrap-companion-div/index.js:127
+#: blocks/bs-column/index.js:55
+#: blocks/bs-container/index.js:56
+#: blocks/bs-row/index.js:54
+#: blocks/rundizstrap-companion-div/index.js:58
 msgid "Default (<div>)"
 msgstr ""
 
-#: blocks/bs-column/index.js:1
-#: blocks/bs-container/index.js:1
-#: blocks/bs-row/index.js:1
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/bs-column/index.js:130
+#: blocks/bs-container/index.js:131
+#: blocks/bs-row/index.js:130
+#: blocks/rundizstrap-companion-div/index.js:134
+#: blocks/bs-column/index.js:63
+#: blocks/bs-container/index.js:64
+#: blocks/bs-row/index.js:62
+#: blocks/rundizstrap-companion-div/index.js:66
 msgid "HTML element"
 msgstr ""
 
-#: blocks/bs-column/index.js:1
+#: blocks/bs-column/index.js:214
+#: blocks/bs-column/index.js:148
 msgid "Please add a Bootstrap column class (e.g. \"col\", \"col-md-6\") in the \"Additional CSS class(es)\" field under Advanced settings."
 msgstr ""
 
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:110
+#: blocks/bs-comment-form/index.js:39
 msgid "Comment Form Settings"
 msgstr ""
 
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:118
+#: blocks/bs-comment-form/index.js:126
+#: blocks/bs-comment-form/index.js:48
+#: blocks/bs-comment-form/index.js:57
 msgid "Button class"
 msgstr ""
 
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:134
+#: blocks/bs-comment-form/index.js:61
 msgid "Replace submit button class, e.g. btn btn-outline-primary"
 msgstr ""
 
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:141
+#: blocks/bs-comment-form/index.js:69
 msgid "Leave a Reply"
 msgstr ""
 
-#: blocks/bs-comment-form/index.js:1
+#: blocks/bs-comment-form/index.js:158
+#: blocks/bs-comment-form/index.js:80
 msgid "Post Comment"
 msgstr ""
 
-#: blocks/bs-container/index.js:1
+#: blocks/bs-container/index.js:215
+#: blocks/bs-container/index.js:149
 msgid "Please add a Bootstrap container class (e.g. \"container\", \"container-fluid\") in the \"Additional CSS class(es)\" field under Advanced settings."
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:136
+#: blocks/bs-navbar-container/index.js:82
 msgid "Navbar Settings"
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:189
+#: blocks/bs-navbar-container/index.js:133
 msgid "Container Settings"
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:198
+#: blocks/bs-navbar-container/index.js:204
+#: blocks/bs-navbar-container/index.js:143
+#: blocks/bs-navbar-container/index.js:148
 msgid "Container Tag Name"
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:213
+#: blocks/bs-navbar-container/index.js:219
+#: blocks/bs-navbar-container/index.js:157
+#: blocks/bs-navbar-container/index.js:162
 msgid "Container Class"
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:227
+#: blocks/bs-navbar-container/index.js:166
 msgid "Default is container-fluid. You can change to container, container-lg, etc."
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:231
+#: blocks/bs-navbar-container/index.js:237
+#: blocks/bs-navbar-container/index.js:172
+#: blocks/bs-navbar-container/index.js:177
 msgid "Container data attributes"
 msgstr ""
 
-#: blocks/bs-navbar-container/index.js:1
+#: blocks/bs-navbar-container/index.js:246
+#: blocks/bs-navbar-container/index.js:252
+#: blocks/bs-navbar-container/index.js:186
+#: blocks/bs-navbar-container/index.js:191
 msgid "Container aria attributes"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:180
+#: blocks/bs-navbar-navigation/index.js:70
 msgid "Auto: first available"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:199
+#: blocks/bs-navbar-navigation/index.js:95
 msgid "Navigation Settings"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:208
+#: blocks/bs-navbar-navigation/index.js:214
+#: blocks/bs-navbar-navigation/index.js:105
+#: blocks/bs-navbar-navigation/index.js:114
 msgid "Navigation"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:220
+#: blocks/bs-navbar-navigation/index.js:118
 msgid "Select a Navigation post or leave auto to use the first available."
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:224
+#: blocks/bs-navbar-navigation/index.js:123
 msgid "Create a new navigation"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:229
+#: blocks/bs-navbar-navigation/index.js:128
 msgid "Manage all navigations"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:234
+#: blocks/bs-navbar-navigation/index.js:133
 msgid "No Navigation posts found. Create one in the Site Editor > Navigation."
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:268
+#: blocks/bs-navbar-navigation/index.js:274
+#: blocks/bs-navbar-navigation/index.js:168
+#: blocks/bs-navbar-navigation/index.js:173
 msgid "Dropdown menu class"
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:279
+#: blocks/bs-navbar-navigation/index.js:176
 msgid "Additional classes for dropdown menu. The base class `dropdown-menu` is always applied."
 msgstr ""
 
-#: blocks/bs-navbar-navigation/index.js:1
+#: blocks/bs-navbar-navigation/index.js:289
+#: blocks/bs-navbar-navigation/index.js:186
 msgid "No Navigation posts found to preview."
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:149
+#: blocks/bs-navbar-responsive-wrapper/index.js:93
 msgid "Navbar responsive wrapper Settings"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:152
+#: blocks/bs-navbar-responsive-wrapper/index.js:98
 msgid "Navbar responsive wrapper"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:170
+#: blocks/bs-navbar-responsive-wrapper/index.js:108
 msgid "Please note that the preview will not display with styles so that editing can work."
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:174
+#: blocks/bs-navbar-responsive-wrapper/index.js:180
+#: blocks/bs-navbar-responsive-wrapper/index.js:113
+#: blocks/bs-navbar-responsive-wrapper/index.js:118
 msgid "Wrapper style"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:227
+#: blocks/bs-navbar-responsive-wrapper/index.js:158
 msgid "Offcanvas Settings"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:229
+#: blocks/bs-navbar-responsive-wrapper/index.js:161
 msgid "Navbar responsive offcanvas"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:1
+#: blocks/bs-navbar-responsive-wrapper/index.js:242
+#: blocks/bs-navbar-responsive-wrapper/index.js:248
+#: blocks/bs-navbar-responsive-wrapper/index.js:175
+#: blocks/bs-navbar-responsive-wrapper/index.js:180
 msgid "Offcanvas header Class"
 msgstr ""
 
 #. translators: %1$s the offcanvas default class name.
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:257
+#: blocks/bs-navbar-responsive-wrapper/index.js:290
+#: blocks/bs-navbar-responsive-wrapper/index.js:371
+#: blocks/bs-navbar-responsive-wrapper/index.js:186
+#: blocks/bs-navbar-responsive-wrapper/index.js:216
+#: blocks/bs-navbar-responsive-wrapper/index.js:286
 #, js-format
 msgid "Default is %1$s."
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:261
+#: blocks/bs-navbar-responsive-wrapper/index.js:267
+#: blocks/bs-navbar-responsive-wrapper/index.js:193
+#: blocks/bs-navbar-responsive-wrapper/index.js:198
 msgid "Offcanvas header title ID"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:272
+#: blocks/bs-navbar-responsive-wrapper/index.js:201
 msgid "HTML id attribute on offcanvas header title"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:276
+#: blocks/bs-navbar-responsive-wrapper/index.js:282
+#: blocks/bs-navbar-responsive-wrapper/index.js:206
+#: blocks/bs-navbar-responsive-wrapper/index.js:211
 msgid "Offcanvas header title Class"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:294
+#: blocks/bs-navbar-responsive-wrapper/index.js:300
+#: blocks/bs-navbar-responsive-wrapper/index.js:223
+#: blocks/bs-navbar-responsive-wrapper/index.js:228
 msgid "Offcanvas header title text"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:305
+#: blocks/bs-navbar-responsive-wrapper/index.js:231
 msgid "You can use text or HTML. This will be display inside offcanvas title."
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:309
+#: blocks/bs-navbar-responsive-wrapper/index.js:315
+#: blocks/bs-navbar-responsive-wrapper/index.js:236
+#: blocks/bs-navbar-responsive-wrapper/index.js:241
 msgid "Close button additional Class"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:323
+#: blocks/bs-navbar-responsive-wrapper/index.js:245
 msgid "This will be additional class next to main close button class."
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:327
+#: blocks/bs-navbar-responsive-wrapper/index.js:333
+#: blocks/bs-navbar-responsive-wrapper/index.js:250
+#: blocks/bs-navbar-responsive-wrapper/index.js:255
 msgid "Close button data attributes"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:342
+#: blocks/bs-navbar-responsive-wrapper/index.js:348
+#: blocks/bs-navbar-responsive-wrapper/index.js:263
+#: blocks/bs-navbar-responsive-wrapper/index.js:268
 msgid "Close button aria attributes"
 msgstr ""
 
-#: blocks/bs-navbar-responsive-wrapper/index.js:2
+#: blocks/bs-navbar-responsive-wrapper/index.js:357
+#: blocks/bs-navbar-responsive-wrapper/index.js:363
+#: blocks/bs-navbar-responsive-wrapper/index.js:276
+#: blocks/bs-navbar-responsive-wrapper/index.js:281
 msgid "Offcanvas body Class"
 msgstr ""
 
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-navbar-toggler-button/index.js:162
+#: blocks/bs-navbar-toggler-button/index.js:96
 msgid "Icon Settings"
 msgstr ""
 
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-navbar-toggler-button/index.js:170
+#: blocks/bs-navbar-toggler-button/index.js:176
+#: blocks/bs-navbar-toggler-button/index.js:105
+#: blocks/bs-navbar-toggler-button/index.js:110
 msgid "Icon Additional Class(es)"
 msgstr ""
 
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-navbar-toggler-button/index.js:184
+#: blocks/bs-navbar-toggler-button/index.js:114
 msgid "Add additional classes to the icon span."
 msgstr ""
 
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-navbar-toggler-button/index.js:188
+#: blocks/bs-navbar-toggler-button/index.js:194
+#: blocks/bs-navbar-toggler-button/index.js:120
+#: blocks/bs-navbar-toggler-button/index.js:125
 msgid "Icon data attributes"
 msgstr ""
 
-#: blocks/bs-navbar-toggler-button/index.js:1
+#: blocks/bs-navbar-toggler-button/index.js:203
+#: blocks/bs-navbar-toggler-button/index.js:209
+#: blocks/bs-navbar-toggler-button/index.js:134
+#: blocks/bs-navbar-toggler-button/index.js:139
 msgid "Icon aria attributes"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:147
+#: blocks/bs-pagination/index.js:77
 msgid "Default (Start)"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:150
+#: blocks/bs-pagination/index.js:81
 msgid "Center"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:153
+#: blocks/bs-pagination/index.js:85
 msgid "End"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:173
+#: blocks/bs-pagination/index.js:182
+#: blocks/bs-pagination/index.js:109
+#: blocks/bs-pagination/index.js:119
 msgid "Show previous/next buttons"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:190
+#: blocks/bs-pagination/index.js:131
 msgid "Previous button text"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:198
+#: blocks/bs-pagination/index.js:140
 msgid "Previous button text/HTML"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:199
+#: blocks/bs-pagination/index.js:141
 msgid "You can use HTML for icons, e.g. <i class=\"bi bi-chevron-left\"></i>"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:207
+#: blocks/bs-pagination/index.js:150
 msgid "Next button text"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:215
+#: blocks/bs-pagination/index.js:159
 msgid "Next button text/HTML"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:216
+#: blocks/bs-pagination/index.js:160
 msgid "You can use HTML for icons, e.g. <i class=\"bi bi-chevron-right\"></i>"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:225
+#: blocks/bs-pagination/index.js:234
+#: blocks/bs-pagination/index.js:171
+#: blocks/bs-pagination/index.js:181
 msgid "Show page numbers"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:242
+#: blocks/bs-pagination/index.js:250
+#: blocks/bs-pagination/index.js:193
+#: blocks/bs-pagination/index.js:202
 msgid "Number of adjacent pages"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:251
+#: blocks/bs-pagination/index.js:203
 msgid "Specify how many links can appear before and after the current page number. Links to the first, current and last page are always visible."
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:262
+#: blocks/bs-pagination/index.js:272
+#: blocks/bs-pagination/index.js:214
+#: blocks/bs-pagination/index.js:225
 msgid "Alignment"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:282
+#: blocks/bs-pagination/index.js:290
+#: blocks/bs-pagination/index.js:236
+#: blocks/bs-pagination/index.js:245
 msgid "Additional CSS class"
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:291
+#: blocks/bs-pagination/index.js:246
 msgid "Add extra CSS classes to the pagination container."
 msgstr ""
 
-#: blocks/bs-pagination/index.js:1
+#: blocks/bs-pagination/index.js:375
+#: blocks/bs-pagination/index.js:321
 msgid "Page navigation preview"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Bootstrap Previous Post"
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Displays the post link that precedes the current post in Bootstrap style. This block is in the RundizStrap Companion."
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Previous post"
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Bootstrap Next Post"
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Displays the post link that follows the current post in Bootstrap style. This block is in the RundizStrap Companion."
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
-msgid "Next post"
-msgstr ""
-
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:155
+#: blocks/bs-post-navigation-link/index.js:65
 msgid "An example title"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:166
+#: blocks/bs-post-navigation-link/index.js:81
 msgid "Unfiltered (default)"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:196
+#: blocks/bs-post-navigation-link/index.js:204
+#: blocks/bs-post-navigation-link/index.js:110
+#: blocks/bs-post-navigation-link/index.js:117
 msgid "Display the title as a link"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:205
+#: blocks/bs-post-navigation-link/index.js:118
 msgid "This will be replace custom label."
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:212
+#: blocks/bs-post-navigation-link/index.js:219
+#: blocks/bs-post-navigation-link/index.js:124
+#: blocks/bs-post-navigation-link/index.js:130
 msgid "Prepend text/HTML"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:224
+#: blocks/bs-post-navigation-link/index.js:133
 msgid "Text or HTML to prepend before the link text."
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:227
+#: blocks/bs-post-navigation-link/index.js:234
+#: blocks/bs-post-navigation-link/index.js:137
+#: blocks/bs-post-navigation-link/index.js:143
 msgid "Append text/HTML"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:239
+#: blocks/bs-post-navigation-link/index.js:146
 msgid "Text or HTML to append after the link text."
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:251
+#: blocks/bs-post-navigation-link/index.js:258
+#: blocks/bs-post-navigation-link/index.js:161
+#: blocks/bs-post-navigation-link/index.js:167
 msgid "Rel"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:334
+#: blocks/bs-post-navigation-link/index.js:237
 msgid "Filter by taxonomy"
 msgstr ""
 
-#: blocks/bs-post-navigation-link/index.js:1
+#: blocks/bs-post-navigation-link/index.js:340
+#: blocks/bs-post-navigation-link/index.js:241
 msgid "Only link to posts that have the same taxonomy terms as the current post. For example the same tags or categories."
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-post-navigation-link/index.js:353
+#: blocks/bs-post-navigation-link/index.js:477
+#: blocks/bs-post-navigation-link/index.js:255
+#: blocks/bs-post-navigation-link/index.js:340
+msgid "Next post"
+msgstr ""
+
+#: blocks/bs-post-navigation-link/index.js:353
+#: blocks/bs-post-navigation-link/index.js:459
+#: blocks/bs-post-navigation-link/index.js:255
+#: blocks/bs-post-navigation-link/index.js:321
+msgid "Previous post"
+msgstr ""
+
+#: blocks/bs-post-navigation-link/index.js:447
+#: blocks/bs-post-navigation-link/index.js:309
+msgid "Bootstrap Previous Post"
+msgstr ""
+
+#: blocks/bs-post-navigation-link/index.js:448
+#: blocks/bs-post-navigation-link/index.js:310
+msgid "Displays the post link that precedes the current post in Bootstrap style. This block is in the RundizStrap Companion."
+msgstr ""
+
+#: blocks/bs-post-navigation-link/index.js:465
+#: blocks/bs-post-navigation-link/index.js:1039
+#: blocks/bs-post-navigation-link/index.js:328
+#: blocks/bs-post-navigation-link/index.js:877
+msgid "Bootstrap Next Post"
+msgstr ""
+
+#: blocks/bs-post-navigation-link/index.js:466
+#: blocks/bs-post-navigation-link/index.js:329
+msgid "Displays the post link that follows the current post in Bootstrap style. This block is in the RundizStrap Companion."
+msgstr ""
+
+#: blocks/bs-search/index.js:178
+#: blocks/bs-search/index.js:109
 msgid "Button outside"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:181
+#: blocks/bs-search/index.js:113
 msgid "Button group with input"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:184
+#: blocks/bs-search/index.js:117
 msgid "No button"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:216
+#: blocks/bs-search/index.js:225
+#: blocks/bs-search/index.js:152
+#: blocks/bs-search/index.js:162
 msgid "For navbar"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:232
+#: blocks/bs-search/index.js:241
+#: blocks/bs-search/index.js:173
+#: blocks/bs-search/index.js:183
 msgid "Show label"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:248
+#: blocks/bs-search/index.js:258
+#: blocks/bs-search/index.js:194
+#: blocks/bs-search/index.js:205
 msgid "Button position"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:269
+#: blocks/bs-search/index.js:278
+#: blocks/bs-search/index.js:218
+#: blocks/bs-search/index.js:228
 msgid "Button use icon"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:285
+#: blocks/bs-search/index.js:293
+#: blocks/bs-search/index.js:238
+#: blocks/bs-search/index.js:247
 msgid "Button classes"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:317
+#: blocks/bs-search/index.js:270
 msgid "Optional placeholder text"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:318
+#: blocks/bs-search/index.js:272
 msgid "Optional placeholder…"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:355
+#: blocks/bs-search/index.js:316
 msgid "Button text"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:356
+#: blocks/bs-search/index.js:317
 msgid "Add button text…"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:379
+#: blocks/bs-search/index.js:342
 msgid "Label text"
 msgstr ""
 
-#: blocks/bs-search/index.js:1
+#: blocks/bs-search/index.js:380
+#: blocks/bs-search/index.js:343
 msgid "Add label…"
 msgstr ""
 
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/rundizstrap-companion-div/index.js:220
+#: blocks/rundizstrap-companion-div/index.js:151
 msgid "HTML Attributes"
 msgstr ""
 
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/rundizstrap-companion-div/index.js:230
+#: blocks/rundizstrap-companion-div/index.js:236
+#: blocks/rundizstrap-companion-div/index.js:162
+#: blocks/rundizstrap-companion-div/index.js:167
 msgctxt "HTML attribute"
 msgid "Accesskey"
 msgstr ""
 
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/rundizstrap-companion-div/index.js:247
+#: blocks/rundizstrap-companion-div/index.js:253
+#: blocks/rundizstrap-companion-div/index.js:175
+#: blocks/rundizstrap-companion-div/index.js:180
 msgctxt "HTML attribute"
 msgid "Lang"
 msgstr ""
 
-#: blocks/rundizstrap-companion-div/index.js:1
+#: blocks/rundizstrap-companion-div/index.js:306
+#: blocks/rundizstrap-companion-div/index.js:312
+#: blocks/rundizstrap-companion-div/index.js:223
+#: blocks/rundizstrap-companion-div/index.js:228
 msgctxt "HTML attribute"
 msgid "Title"
 msgstr ""

@@ -1,5 +1,5 @@
 {
-    "translation-revision-date": "2026-08-16 17:10+0700",
+    "translation-revision-date": "2026-12-03 14:29+0700",
     "generator": "WP-CLI\/2.12.0",
     "source": "blocks\/bs-navbar-toggler-button\/index.js",
     "domain": "messages",
@@ -8,19 +8,10 @@
             "": {
                 "domain": "messages",
                 "lang": "th",
-                "plural-forms": "nplurals=2; plural=(n != 1);"
+                "plural-forms": "nplurals=1; plural=0;"
             },
             "Remove": [
                 "\u0e40\u0e2d\u0e32\u0e2d\u0e2d\u0e01"
-            ],
-            "Key": [
-                "Key"
-            ],
-            "Value": [
-                "\u0e04\u0e48\u0e32"
-            ],
-            "Add attribute": [
-                "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e41\u0e2d\u0e15\u0e17\u0e23\u0e34\u0e1a\u0e34\u0e27\u0e15\u0e4c"
             ],
             "Button Settings": [
                 "\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e1b\u0e38\u0e48\u0e21"
@@ -30,6 +21,18 @@
             ],
             "Aria attributes": [
                 "\u0e41\u0e2d\u0e15\u0e17\u0e23\u0e34\u0e1a\u0e34\u0e27\u0e15\u0e4c aria"
+            ],
+            "Key": [
+                "Key"
+            ],
+            "Value": [
+                "\u0e04\u0e48\u0e32"
+            ],
+            "Duplicate attribute name: %s. Please use a unique attribute name.": [
+                "\u0e0a\u0e37\u0e48\u0e2d\u0e41\u0e2d\u0e15\u0e17\u0e23\u0e34\u0e1a\u0e34\u0e27\u0e15\u0e4c\u0e0b\u0e49\u0e33\u0e01\u0e31\u0e19: %s \u0e42\u0e1b\u0e23\u0e14\u0e43\u0e0a\u0e49\u0e0a\u0e37\u0e48\u0e2d\u0e41\u0e2d\u0e15\u0e17\u0e23\u0e34\u0e1a\u0e34\u0e27\u0e15\u0e4c\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e0b\u0e49\u0e33\u0e01\u0e31\u0e19."
+            ],
+            "Add attribute": [
+                "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e41\u0e2d\u0e15\u0e17\u0e23\u0e34\u0e1a\u0e34\u0e27\u0e15\u0e4c"
             ],
             "Icon Settings": [
                 "\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e44\u0e2d\u0e04\u0e2d\u0e19"
