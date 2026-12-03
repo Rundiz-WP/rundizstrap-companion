@@ -5,7 +5,7 @@ Tags: bootstrap
 Tested up to: 7.2
 Requires at least: 6.1
 Requires PHP: 8.0
-Stable Tag: 1.0.5
+Stable Tag: 1.0.6dev-20261203
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -74,6 +74,10 @@ If you have the capability to edit theme options, you can access the help page u
 16. Plugin help page
 
 == Changelog ==
+= 1.0.6 =
+xxxx-xx-xx
+
+* Blocks: Add error notice when duplicate custom attribute name detected.
 
 = 1.0.5 =
 2026-11-30

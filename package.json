@@ -1,6 +1,6 @@
 {
     "name": "rundizstrap-companion",
-    "version": "1.0.5",
+    "version": "1.0.6dev-20261203",
     "description": "The WordPress Blocks for RundizStrap theme based on latest Bootstrap.",
     "private": true,
     "type": "module",
