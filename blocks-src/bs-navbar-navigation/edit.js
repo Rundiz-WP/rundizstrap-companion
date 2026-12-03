@@ -33,8 +33,8 @@ import { ServerSideRender } from '@wordpress/server-side-render';
 
 import metadata from './block.json';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Edit({ attributes, setAttributes }) {
@@ -130,7 +130,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -144,7 +144,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}
@@ -161,7 +161,7 @@ export default function Edit({ attributes, setAttributes }) {
                         <TextControl
                             label={__('Dropdown menu class', 'rundizstrap-companion')}
                             value={dropdownClassName}
-                            onChange={(value) => setAttributes({ dropdownClassName: rundizstrap_companion_sanitize_html_class_list(value, true) })}
+                            onChange={(value) => setAttributes({ dropdownClassName: sanitize_html_class_list(value, true) })}
                             help={__('Additional classes for dropdown menu. The base class `dropdown-menu` is always applied.', 'rundizstrap-companion')}
                         />
                     </ToolsPanelItem>

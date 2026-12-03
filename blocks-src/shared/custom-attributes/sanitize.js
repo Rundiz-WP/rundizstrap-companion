@@ -18,7 +18,7 @@
  * @param {string} [fallback=''] - The value to return if the sanitization ends up as an empty string.
  * @returns {string} The sanitized value.
  */
-export function rundizstrap_companion_sanitize_html_class(classname, fallback = '') {
+export function sanitize_html_class(classname, fallback = '') {
     if (typeof(classname) !== 'string') {
         return classname;
     }
@@ -32,11 +32,11 @@ export function rundizstrap_companion_sanitize_html_class(classname, fallback = 
     // If the result is empty and a fallback is provided,
     // recursively sanitize the fallback and return it instead.
     if (sanitized === '' && fallback) {
-        return rundizstrap_companion_sanitize_html_class(fallback);
+        return sanitize_html_class(fallback);
     }
 
     return sanitized;
-}// rundizstrap_companion_sanitize_html_class
+}// sanitize_html_class
 
 
 /**
@@ -47,13 +47,13 @@ export function rundizstrap_companion_sanitize_html_class(classname, fallback = 
  * @param {boolean} keepTrailingSpace Keep one trailing space while typing.
  * @returns {string}
  */
-export function rundizstrap_companion_sanitize_html_class_list(classNames, keepTrailingSpace = false) {
+export function sanitize_html_class_list(classNames, keepTrailingSpace = false) {
     const stringValue = (typeof classNames === 'string' ? classNames : '');
     const hasTrailingSpace = /\s$/.test(stringValue);
 
     const sanitizedClassNames = stringValue
         .split(/\s+/)
-        .map((item) => rundizstrap_companion_sanitize_html_class(item))
+        .map((item) => sanitize_html_class(item))
         .filter((item) => item !== '')
         .join(' ');
 
@@ -62,7 +62,7 @@ export function rundizstrap_companion_sanitize_html_class_list(classNames, keepT
     }
 
     return sanitizedClassNames;
-}// rundizstrap_companion_sanitize_html_class_list
+}// sanitize_html_class_list
 
 
 /**
@@ -75,7 +75,7 @@ export function rundizstrap_companion_sanitize_html_class_list(classNames, keepT
  * @param {string} str Input value.
  * @returns {string}
  */
-export default function rundizstrap_companion_sanitize_text_field(str) {
+export default function sanitize_text_field(str) {
     if (str === null || str === undefined) {
         return '';
     }
@@ -112,4 +112,4 @@ export default function rundizstrap_companion_sanitize_text_field(str) {
     }
 
     return filtered;
-}// rundizstrap_companion_sanitize_text_field
+}// sanitize_text_field

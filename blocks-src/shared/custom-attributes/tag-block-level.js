@@ -6,7 +6,7 @@
  * @link https://www.geeksforgeeks.org/html/html-block-and-inline-elements/ Example list of HTML block level.
  */
 
-export const rundizstrap_companion_blockLevelTagNameOptions = [
+export const blockLevelTagNameOptions = [
     'div',
     'header',
     'main',
@@ -18,7 +18,7 @@ export const rundizstrap_companion_blockLevelTagNameOptions = [
 ];
 
 
-export const rundizstrap_companion_allowedBlockLevelTagNames = new Set(rundizstrap_companion_blockLevelTagNameOptions);
+export const allowedBlockLevelTagNames = new Set(blockLevelTagNameOptions);
 
 
 /**
@@ -29,17 +29,17 @@ export const rundizstrap_companion_allowedBlockLevelTagNames = new Set(rundizstr
  * @param {string} defaultTagName Manually-defined default tag for each block.
  * @returns {string}
  */
-export function rundizstrap_companion_sanitizeTagName(tagName, defaultTagName) {
+export function sanitizeTagName(tagName, defaultTagName) {
     const normalizedTagName = String(tagName || '').trim().toLowerCase();
     const normalizedDefaultTagName = String(defaultTagName || '').trim().toLowerCase();
 
-    if (rundizstrap_companion_allowedBlockLevelTagNames.has(normalizedTagName)) {
+    if (allowedBlockLevelTagNames.has(normalizedTagName)) {
         return normalizedTagName;
     }
 
-    if (rundizstrap_companion_allowedBlockLevelTagNames.has(normalizedDefaultTagName)) {
+    if (allowedBlockLevelTagNames.has(normalizedDefaultTagName)) {
         return normalizedDefaultTagName;
     }
 
     return 'div';
-}// rundizstrap_companion_sanitizeTagName
+}// sanitizeTagName

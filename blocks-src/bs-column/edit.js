@@ -27,9 +27,9 @@ import { useRef, useEffect } from '@wordpress/element';
 
 import { useSelect } from '@wordpress/data';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import { rundizstrap_companion_blockLevelTagNameOptions, rundizstrap_companion_sanitizeTagName } from '../../assets/js/blocks/shared/rundizstrap-companion-tag-block-level.js';
+import { blockLevelTagNameOptions, sanitizeTagName } from '../shared/custom-attributes/tag-block-level.js';
 
 
 const DEFAULT_TAG_NAME = 'div';
@@ -44,7 +44,7 @@ const DEFAULT_TAG_NAME = 'div';
  * @return {JSX.Element} The control group.
  */
 function GroupEditControls({ tagName, onSelectTagName }) {
-    const tagNameOptions = rundizstrap_companion_blockLevelTagNameOptions.map((item) => ({
+    const tagNameOptions = blockLevelTagNameOptions.map((item) => ({
         label: (item === DEFAULT_TAG_NAME ? __('Default (<div>)', 'rundizstrap-companion') : '<' + item + '>'),
         value: item,
     }));
@@ -79,7 +79,7 @@ function GroupEdit({ attributes, setAttributes, clientId }) {
         dataAttributes,
         ariaAttributes,
     } = attributes;
-    const TagName = rundizstrap_companion_sanitizeTagName(tagName, DEFAULT_TAG_NAME);
+    const TagName = sanitizeTagName(tagName, DEFAULT_TAG_NAME);
 
     const { hasInnerBlocks } = useSelect(
         (select) => {
@@ -131,7 +131,7 @@ function GroupEdit({ attributes, setAttributes, clientId }) {
             <GroupEditControls
                 tagName={TagName}
                 onSelectTagName={(value) =>
-                    setAttributes({ tagName: rundizstrap_companion_sanitizeTagName(value, DEFAULT_TAG_NAME) })
+                    setAttributes({ tagName: sanitizeTagName(value, DEFAULT_TAG_NAME) })
                 }
             />
             {!hasColumnClass && (
@@ -157,7 +157,7 @@ function GroupEdit({ attributes, setAttributes, clientId }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -170,7 +170,7 @@ function GroupEdit({ attributes, setAttributes, clientId }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}

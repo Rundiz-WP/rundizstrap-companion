@@ -17,7 +17,7 @@ import { safeHTML } from '@wordpress/dom';
 
 import { useEffect } from '@wordpress/element';
 
-import rundizstrap_companion_sanitize_text_field from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import sanitize_text_field from '../shared/custom-attributes/sanitize.js';
 
 import {
     Disabled,
@@ -254,7 +254,7 @@ export default function Edit({attributes, setAttributes}) {
         paginationClasses += ' ' + alignment;
     }
 
-    const sanitizedAdditionalClass = rundizstrap_companion_sanitize_text_field(additionalClass || '');
+    const sanitizedAdditionalClass = sanitize_text_field(additionalClass || '');
     if (sanitizedAdditionalClass) {
         paginationClasses += ' ' + sanitizedAdditionalClass;
     }

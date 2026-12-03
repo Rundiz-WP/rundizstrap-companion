@@ -26,13 +26,13 @@ import { useRef } from '@wordpress/element';
 
 import { useSelect } from '@wordpress/data';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import rundizstrap_companion_sanitize_text_field from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import sanitize_text_field from '../shared/custom-attributes/sanitize.js';
 
-import { rundizstrap_companion_blockLevelTagNameOptions, rundizstrap_companion_sanitizeTagName } from '../../assets/js/blocks/shared/rundizstrap-companion-tag-block-level.js';
+import { blockLevelTagNameOptions, sanitizeTagName } from '../shared/custom-attributes/tag-block-level.js';
 
 
 const DEFAULT_TAG_NAME = 'div';
@@ -47,7 +47,7 @@ const DEFAULT_TAG_NAME = 'div';
  * @return {JSX.Element} The control group.
  */
 function GroupEditControls({ tagName, onSelectTagName }) {
-    const tagNameOptions = rundizstrap_companion_blockLevelTagNameOptions.map((item) => ({
+    const tagNameOptions = blockLevelTagNameOptions.map((item) => ({
         label: (item === DEFAULT_TAG_NAME ? __('Default (<div>)', 'rundizstrap-companion') : '<' + item + '>'),
         value: item,
     }));
@@ -86,11 +86,11 @@ export default function Edit({ attributes, setAttributes, clientId }) {
         dataAttributes,
         ariaAttributes,
     } = attributes;
-    const TagName = rundizstrap_companion_sanitizeTagName(tagName, DEFAULT_TAG_NAME);
-    const sanitizedAccesskey = rundizstrap_companion_sanitize_text_field(accesskey);
-    const sanitizedLang = rundizstrap_companion_sanitize_text_field(lang);
-    const sanitizedRole = rundizstrap_companion_sanitize_text_field(role);
-    const sanitizedTitle = rundizstrap_companion_sanitize_text_field(title);
+    const TagName = sanitizeTagName(tagName, DEFAULT_TAG_NAME);
+    const sanitizedAccesskey = sanitize_text_field(accesskey);
+    const sanitizedLang = sanitize_text_field(lang);
+    const sanitizedRole = sanitize_text_field(role);
+    const sanitizedTitle = sanitize_text_field(title);
 
     const { hasInnerBlocks } = useSelect(
         (select) => {
@@ -114,8 +114,8 @@ export default function Edit({ attributes, setAttributes, clientId }) {
         ...(sanitizedRole ? { role: sanitizedRole } : {}),
         ...(Number.isInteger(tabindex) ? { tabIndex: tabindex } : {}),
         ...(sanitizedTitle ? { title: sanitizedTitle } : {}),
-        ...rundizstrap_companion_attribute_to_props(dataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-'),
+        ...attribute_to_props(dataAttributes, 'data-'),
+        ...attribute_to_props(ariaAttributes, 'aria-'),
     });
 
     let renderAppender;
@@ -136,7 +136,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
             <GroupEditControls
                 tagName={TagName}
                 onSelectTagName={(value) =>
-                    setAttributes({ tagName: rundizstrap_companion_sanitizeTagName(value, DEFAULT_TAG_NAME) })
+                    setAttributes({ tagName: sanitizeTagName(value, DEFAULT_TAG_NAME) })
                 }
             />
             <InspectorControls>
@@ -160,7 +160,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                             label={_x('Accesskey', 'HTML attribute', 'rundizstrap-companion')}
                             value={accesskey}
                             onChange={(value) => setAttributes({ accesskey: value })}
-                            onBlur={() => setAttributes({ accesskey: rundizstrap_companion_sanitize_text_field(accesskey) })}
+                            onBlur={() => setAttributes({ accesskey: sanitize_text_field(accesskey) })}
                         />
                     </ToolsPanelItem>
                     <ToolsPanelItem
@@ -173,7 +173,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                             label={_x('Lang', 'HTML attribute', 'rundizstrap-companion')}
                             value={lang}
                             onChange={(value) => setAttributes({ lang: value })}
-                            onBlur={() => setAttributes({ lang: rundizstrap_companion_sanitize_text_field(lang) })}
+                            onBlur={() => setAttributes({ lang: sanitize_text_field(lang) })}
                         />
                     </ToolsPanelItem>
                     <ToolsPanelItem
@@ -186,7 +186,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                             label={_x('Role', 'HTML attribute', 'rundizstrap-companion')}
                             value={role}
                             onChange={(value) => setAttributes({ role: value })}
-                            onBlur={() => setAttributes({ role: rundizstrap_companion_sanitize_text_field(role) })}
+                            onBlur={() => setAttributes({ role: sanitize_text_field(role) })}
                         />
                     </ToolsPanelItem>
                     <ToolsPanelItem
@@ -221,7 +221,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                             label={_x('Title', 'HTML attribute', 'rundizstrap-companion')}
                             value={title}
                             onChange={(value) => setAttributes({ title: value })}
-                            onBlur={() => setAttributes({ title: rundizstrap_companion_sanitize_text_field(title) })}
+                            onBlur={() => setAttributes({ title: sanitize_text_field(title) })}
                         />
                     </ToolsPanelItem>
                 </ToolsPanel>
@@ -240,7 +240,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -253,7 +253,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}

@@ -16,9 +16,9 @@ import {
 import { useEffect, useState } from '@wordpress/element';
 
 import {
-    rundizstrap_companion_sanitizeAttributeKey,
-    rundizstrap_companion_sanitizeAttributeValue,
-} from './rundizstrap-companion-attributes.js';
+    sanitizeAttributeKey,
+    sanitizeAttributeValue,
+} from './attributes.js';
 
 
 /**
@@ -31,7 +31,7 @@ import {
  * @param {object} props.onChange The onchange callback.
  * @param {string} props.prefix attribute prefix. For example: `aria-`, `data-`.
  */
-export default function RundizStrapCompanionKeyValueCtrl ({ label, value, onChange, prefix = '' }) {
+export default function KeyValueCtrl ({ label, value, onChange, prefix = '' }) {
     // Ensure value is an object
     const attributes = value || {};
     const [localAttributes, setLocalAttributes] = useState([]);
@@ -43,13 +43,13 @@ export default function RundizStrapCompanionKeyValueCtrl ({ label, value, onChan
     }, [value]);
 
     const toSanitizedAttributesObject = (items) => items.reduce((obj, item) => {
-        const sanitizedKey = rundizstrap_companion_sanitizeAttributeKey(item.key, prefix);
+        const sanitizedKey = sanitizeAttributeKey(item.key, prefix);
 
         if (!sanitizedKey) {
             return obj;
         }
 
-        obj[sanitizedKey] = rundizstrap_companion_sanitizeAttributeValue(item.val);
+        obj[sanitizedKey] = sanitizeAttributeValue(item.val);
 
         return obj;
     }, {});
@@ -57,7 +57,7 @@ export default function RundizStrapCompanionKeyValueCtrl ({ label, value, onChan
     const commitAttributes = (items) => {
         // Check duplicate keys using sanitized format to prevent collisions.
         const keys = items
-            .map((attr) => rundizstrap_companion_sanitizeAttributeKey(attr.key, prefix))
+            .map((attr) => sanitizeAttributeKey(attr.key, prefix))
             .filter((key) => key !== '');
         const hasDuplicates = keys.some((key, i) => keys.indexOf(key) !== i);
 
@@ -115,4 +115,4 @@ export default function RundizStrapCompanionKeyValueCtrl ({ label, value, onChan
             </Button>
         </div>
     );
-};// RundizStrapCompanionKeyValueCtrl
+};// KeyValueCtrl

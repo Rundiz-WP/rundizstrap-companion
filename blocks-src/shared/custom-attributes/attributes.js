@@ -12,7 +12,7 @@
  *
  * @since 0.0.4
  */
-export const rundizstrap_companion_allowedAttributePrefixes = ['data-', 'aria-'];
+export const allowedAttributePrefixes = ['data-', 'aria-'];
 
 
 /**
@@ -23,7 +23,7 @@ export const rundizstrap_companion_allowedAttributePrefixes = ['data-', 'aria-']
  * @param {string} prefix Prefix like 'data-' or 'aria-'.
  * @returns {Object} Props object.
  */
-export default function rundizstrap_companion_attribute_to_props(attributes, prefix) {
+export default function attribute_to_props(attributes, prefix) {
     const props = {};
 
     if (!attributes) {
@@ -32,22 +32,22 @@ export default function rundizstrap_companion_attribute_to_props(attributes, pre
 
     const normalizedPrefix = String(prefix || '').toLowerCase();
 
-    if (!rundizstrap_companion_allowedAttributePrefixes.includes(normalizedPrefix)) {
+    if (!allowedAttributePrefixes.includes(normalizedPrefix)) {
         return props;
     }
 
     Object.entries(attributes).forEach(([key, value]) => {
-        const sanitizedKey = rundizstrap_companion_sanitizeAttributeKey(key, normalizedPrefix);
+        const sanitizedKey = sanitizeAttributeKey(key, normalizedPrefix);
 
         if (!sanitizedKey) {
             return;
         }
 
-        props[`${normalizedPrefix}${sanitizedKey}`] = rundizstrap_companion_sanitizeAttributeValue(value);
+        props[`${normalizedPrefix}${sanitizedKey}`] = sanitizeAttributeValue(value);
     });
 
     return props;
-}// rundizstrap_companion_attribute_to_props
+}// attribute_to_props
 
 
 /**
@@ -58,7 +58,7 @@ export default function rundizstrap_companion_attribute_to_props(attributes, pre
  * @param {string} prefix Attribute prefix to strip. For example: `aria-`, `data-`.
  * @returns {string}
  */
-export function rundizstrap_companion_sanitizeAttributeKey(key, prefix = '') {
+export function sanitizeAttributeKey(key, prefix = '') {
     if (key === undefined || key === null) {
         return '';
     }
@@ -83,7 +83,7 @@ export function rundizstrap_companion_sanitizeAttributeKey(key, prefix = '') {
     }
 
     return sanitizedKey;
-}// rundizstrap_companion_sanitizeAttributeKey
+}// sanitizeAttributeKey
 
 
 /**
@@ -96,7 +96,7 @@ export function rundizstrap_companion_sanitizeAttributeKey(key, prefix = '') {
  * @param {string} value Attribute value.
  * @returns {string}
  */
-export function rundizstrap_companion_sanitizeAttributeValue(value) {
+export function sanitizeAttributeValue(value) {
     if (value === undefined || value === null) {
         return '';
     }
@@ -112,4 +112,4 @@ export function rundizstrap_companion_sanitizeAttributeValue(value) {
         .replace(/[\r\n\t]/g, ' ')// replace new lines, tabs with space.
         .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, '')// find any of those unsafe/invisible control chars globally and remove them.
         .trim();
-}// rundizstrap_companion_sanitizeAttributeValue
+}// sanitizeAttributeValue

@@ -54,7 +54,7 @@ import {
     __experimentalToolsPanelItem as ToolsPanelItem,
 } from '@wordpress/components';
 
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 
 /**
@@ -124,7 +124,7 @@ export default function Edit({attributes, setAttributes}) {
         return buttonDefaultPosition;
     };
     const sanitizedButtonPosition = sanitizeButtonPosition(buttonPosition);
-    const sanitizedButtonClass = rundizstrap_companion_sanitize_html_class_list(buttonClass || '');
+    const sanitizedButtonClass = sanitize_html_class_list(buttonClass || '');
 
     // controls has been copied from WordPress core search block.
     const controls = (
@@ -240,8 +240,8 @@ export default function Edit({attributes, setAttributes}) {
                                 <TextControl
                                     label={__('Button classes', 'rundizstrap-companion')}
                                     value={buttonClass}
-                                    onChange={(value) => setAttributes({ buttonClass: rundizstrap_companion_sanitize_html_class_list(value, true) })}
-                                    onBlur={() => setAttributes({ buttonClass: rundizstrap_companion_sanitize_html_class_list(buttonClass || '') })}
+                                    onChange={(value) => setAttributes({ buttonClass: sanitize_html_class_list(value, true) })}
+                                    onBlur={() => setAttributes({ buttonClass: sanitize_html_class_list(buttonClass || '') })}
                                 />
                             </ToolsPanelItem>
                         </>

@@ -17,23 +17,23 @@ import {
     __experimentalToolsPanelItem as ToolsPanelItem
 } from '@wordpress/components';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 import {
-    rundizstrap_companion_blockLevelTagNameOptions,
-    rundizstrap_companion_sanitizeTagName
-} from '../../assets/js/blocks/shared/rundizstrap-companion-tag-block-level.js';
+    blockLevelTagNameOptions,
+    sanitizeTagName
+} from '../shared/custom-attributes/tag-block-level.js';
 
 
 const DEFAULT_TAG_NAME = 'nav';
 
 const DEFAULT_CONTAINER_TAG_NAME = 'div';
 
-const BLOCK_LEVEL_TAG_NAME_OPTIONS = rundizstrap_companion_blockLevelTagNameOptions.map((item) => ({
+const BLOCK_LEVEL_TAG_NAME_OPTIONS = blockLevelTagNameOptions.map((item) => ({
     label: '<' + item + '>',
     value: item,
 }));
@@ -50,20 +50,20 @@ export default function Edit({ attributes, setAttributes }) {
         containerAriaAttributes
     } = attributes;
 
-    const SanitizedTagName = rundizstrap_companion_sanitizeTagName(tagName, DEFAULT_TAG_NAME);
-    const SanitizedContainerTagName = rundizstrap_companion_sanitizeTagName(containerTagName, DEFAULT_CONTAINER_TAG_NAME);
-    const sanitizedContainerClassName = rundizstrap_companion_sanitize_html_class_list(containerClassName || '');
+    const SanitizedTagName = sanitizeTagName(tagName, DEFAULT_TAG_NAME);
+    const SanitizedContainerTagName = sanitizeTagName(containerTagName, DEFAULT_CONTAINER_TAG_NAME);
+    const sanitizedContainerClassName = sanitize_html_class_list(containerClassName || '');
 
     const blockProps = useBlockProps({
         className: 'navbar',
-        ...rundizstrap_companion_attribute_to_props(dataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-'),
+        ...attribute_to_props(dataAttributes, 'data-'),
+        ...attribute_to_props(ariaAttributes, 'aria-'),
     });
 
     const innerBlocksProps = useInnerBlocksProps({
         className: sanitizedContainerClassName,
-        ...rundizstrap_companion_attribute_to_props(containerDataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(containerAriaAttributes, 'aria-'),
+        ...attribute_to_props(containerDataAttributes, 'data-'),
+        ...attribute_to_props(containerAriaAttributes, 'aria-'),
     });
 
     // Helper to check if objects are empty
@@ -90,7 +90,7 @@ export default function Edit({ attributes, setAttributes }) {
                             label={__('Tag Name', 'rundizstrap-companion')}
                             value={SanitizedTagName}
                             options={BLOCK_LEVEL_TAG_NAME_OPTIONS}
-                            onChange={(value) => setAttributes({ tagName: rundizstrap_companion_sanitizeTagName(value, DEFAULT_TAG_NAME) })}
+                            onChange={(value) => setAttributes({ tagName: sanitizeTagName(value, DEFAULT_TAG_NAME) })}
                         />
                     </ToolsPanelItem>
 
@@ -100,7 +100,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -114,7 +114,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}
@@ -142,7 +142,7 @@ export default function Edit({ attributes, setAttributes }) {
                             label={__('Container Tag Name', 'rundizstrap-companion')}
                             value={SanitizedContainerTagName}
                             options={BLOCK_LEVEL_TAG_NAME_OPTIONS}
-                            onChange={(value) => setAttributes({ containerTagName: rundizstrap_companion_sanitizeTagName(value, DEFAULT_CONTAINER_TAG_NAME) })}
+                            onChange={(value) => setAttributes({ containerTagName: sanitizeTagName(value, DEFAULT_CONTAINER_TAG_NAME) })}
                         />
                     </ToolsPanelItem>
 
@@ -155,8 +155,8 @@ export default function Edit({ attributes, setAttributes }) {
                         <TextControl
                             label={__('Container Class', 'rundizstrap-companion')}
                             value={containerClassName}
-                            onChange={(value) => setAttributes({ containerClassName: rundizstrap_companion_sanitize_html_class_list(value, true) })}
-                            onBlur={() => setAttributes({ containerClassName: rundizstrap_companion_sanitize_html_class_list(containerClassName || '') })}
+                            onChange={(value) => setAttributes({ containerClassName: sanitize_html_class_list(value, true) })}
+                            onBlur={() => setAttributes({ containerClassName: sanitize_html_class_list(containerClassName || '') })}
                             help={__('Default is container-fluid. You can change to container, container-lg, etc.', 'rundizstrap-companion')}
                         />
                     </ToolsPanelItem>
@@ -167,7 +167,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ containerDataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Container data attributes', 'rundizstrap-companion') + ' '}
                             value={containerDataAttributes}
                             onChange={(value) => setAttributes({ containerDataAttributes: value })}
@@ -181,7 +181,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ containerAriaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Container aria attributes', 'rundizstrap-companion') + ' '}
                             value={containerAriaAttributes}
                             onChange={(value) => setAttributes({ containerAriaAttributes: value })}

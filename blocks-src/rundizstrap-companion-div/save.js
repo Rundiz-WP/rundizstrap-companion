@@ -7,11 +7,11 @@
 
 import { useInnerBlocksProps, useBlockProps } from '@wordpress/block-editor';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import rundizstrap_companion_sanitize_text_field from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import sanitize_text_field from '../shared/custom-attributes/sanitize.js';
 
-import { rundizstrap_companion_sanitizeTagName } from '../../assets/js/blocks/shared/rundizstrap-companion-tag-block-level.js';
+import { sanitizeTagName } from '../shared/custom-attributes/tag-block-level.js';
 
 
 const DEFAULT_TAG_NAME = 'div';
@@ -35,11 +35,11 @@ export default function Save({ attributes }) {
         dataAttributes,
         ariaAttributes,
     } = attributes;
-    const SanitizedTagName = rundizstrap_companion_sanitizeTagName(tagName, DEFAULT_TAG_NAME);
-    const sanitizedAccesskey = rundizstrap_companion_sanitize_text_field(accesskey);
-    const sanitizedLang = rundizstrap_companion_sanitize_text_field(lang);
-    const sanitizedRole = rundizstrap_companion_sanitize_text_field(role);
-    const sanitizedTitle = rundizstrap_companion_sanitize_text_field(title);
+    const SanitizedTagName = sanitizeTagName(tagName, DEFAULT_TAG_NAME);
+    const sanitizedAccesskey = sanitize_text_field(accesskey);
+    const sanitizedLang = sanitize_text_field(lang);
+    const sanitizedRole = sanitize_text_field(role);
+    const sanitizedTitle = sanitize_text_field(title);
 
     const blockProps = useBlockProps.save({
         ...(sanitizedAccesskey ? { accessKey: sanitizedAccesskey } : {}),
@@ -47,8 +47,8 @@ export default function Save({ attributes }) {
         ...(sanitizedRole ? { role: sanitizedRole } : {}),
         ...(Number.isInteger(tabindex) ? { tabIndex: tabindex } : {}),
         ...(sanitizedTitle ? { title: sanitizedTitle } : {}),
-        ...rundizstrap_companion_attribute_to_props(dataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-'),
+        ...attribute_to_props(dataAttributes, 'data-'),
+        ...attribute_to_props(ariaAttributes, 'aria-'),
     });
 
     const innerBlocksProps = useInnerBlocksProps.save(blockProps);

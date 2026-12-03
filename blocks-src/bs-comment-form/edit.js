@@ -16,13 +16,13 @@ import {
     __experimentalToolsPanel as ToolsPanel,
     __experimentalToolsPanelItem as ToolsPanelItem,
 } from '@wordpress/components';
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Edit({ attributes, setAttributes }) {
     const { buttonClassName } = attributes;
     const buttonClassDefault = 'btn btn-primary';
-    const sanitizedButtonClassName = rundizstrap_companion_sanitize_html_class_list(buttonClassName || '');
+    const sanitizedButtonClassName = sanitize_html_class_list(buttonClassName || '');
     const submitButtonClass = (sanitizedButtonClassName && sanitizedButtonClassName.trim() ? sanitizedButtonClassName.trim() : buttonClassDefault);
 
     return (
@@ -49,8 +49,8 @@ export default function Edit({ attributes, setAttributes }) {
                         <TextControl
                             label={__('Button class', 'rundizstrap-companion')}
                             value={buttonClassName}
-                            onChange={(value) => setAttributes({ buttonClassName: rundizstrap_companion_sanitize_html_class_list(value, true) })}
-                            onBlur={() => setAttributes({ buttonClassName: rundizstrap_companion_sanitize_html_class_list(buttonClassName || '') })}
+                            onChange={(value) => setAttributes({ buttonClassName: sanitize_html_class_list(value, true) })}
+                            onBlur={() => setAttributes({ buttonClassName: sanitize_html_class_list(buttonClassName || '') })}
                             help={__('Replace submit button class, e.g. btn btn-outline-primary', 'rundizstrap-companion')}
                         />
                     </ToolsPanelItem>

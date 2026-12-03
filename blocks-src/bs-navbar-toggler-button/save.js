@@ -8,9 +8,9 @@
 
 import { useBlockProps } from '@wordpress/block-editor';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Save({ attributes }) {
@@ -21,20 +21,20 @@ export default function Save({ attributes }) {
         iconDataAttributes,
         iconAriaAttributes
     } = attributes;
-    const sanitizedIconClassName = rundizstrap_companion_sanitize_html_class_list(iconClassName || '');
+    const sanitizedIconClassName = sanitize_html_class_list(iconClassName || '');
     const blockProps = useBlockProps.save({
         className: 'navbar-toggler',
         type: 'button'
     });
 
-    const dataProps = rundizstrap_companion_attribute_to_props(dataAttributes, 'data-');
-    const ariaProps = rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-');
+    const dataProps = attribute_to_props(dataAttributes, 'data-');
+    const ariaProps = attribute_to_props(ariaAttributes, 'aria-');
 
     // Merge outer attributes into blockProps
     Object.assign(blockProps, dataProps, ariaProps);
 
-    const iconDataProps = rundizstrap_companion_attribute_to_props(iconDataAttributes, 'data-');
-    const iconAriaProps = rundizstrap_companion_attribute_to_props(iconAriaAttributes, 'aria-');
+    const iconDataProps = attribute_to_props(iconDataAttributes, 'data-');
+    const iconAriaProps = attribute_to_props(iconAriaAttributes, 'aria-');
     const iconProps = {
         className: `navbar-toggler-icon ${sanitizedIconClassName}`.trim(),
         ...iconDataProps,

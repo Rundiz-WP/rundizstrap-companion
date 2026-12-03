@@ -23,9 +23,9 @@ import {
 
 import { useEffect } from '@wordpress/element';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
 
 export default function Edit({ attributes, setAttributes }) {
@@ -65,8 +65,8 @@ export default function Edit({ attributes, setAttributes }) {
 
     const isObjectEmpty = (obj) => Object.keys(obj || {}).length === 0;
 
-    const dataProps = rundizstrap_companion_attribute_to_props(dataAttributes, 'data-');
-    const ariaProps = rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-');
+    const dataProps = attribute_to_props(dataAttributes, 'data-');
+    const ariaProps = attribute_to_props(ariaAttributes, 'aria-');
     const sanitizedTextHtml = safeHTML(textHtml || '');
 
     const blockProps = useBlockProps({
@@ -388,7 +388,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -401,7 +401,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}

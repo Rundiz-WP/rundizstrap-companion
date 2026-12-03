@@ -16,11 +16,11 @@ import {
     __experimentalToolsPanelItem as ToolsPanelItem
 } from '@wordpress/components';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import { rundizstrap_companion_sanitize_html_class_list } from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import { sanitize_html_class_list } from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Edit({ attributes, setAttributes }) {
@@ -31,17 +31,17 @@ export default function Edit({ attributes, setAttributes }) {
         iconDataAttributes,
         iconAriaAttributes
     } = attributes;
-    const sanitizedIconClassName = rundizstrap_companion_sanitize_html_class_list(iconClassName || '');
+    const sanitizedIconClassName = sanitize_html_class_list(iconClassName || '');
     const blockProps = useBlockProps({
         className: 'navbar-toggler',
         type: 'button',
-        ...rundizstrap_companion_attribute_to_props(dataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-'),
+        ...attribute_to_props(dataAttributes, 'data-'),
+        ...attribute_to_props(ariaAttributes, 'aria-'),
     });
     const iconProps = {
         className: `navbar-toggler-icon ${sanitizedIconClassName}`.trim(),
-        ...rundizstrap_companion_attribute_to_props(iconDataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(iconAriaAttributes, 'aria-'),
+        ...attribute_to_props(iconDataAttributes, 'data-'),
+        ...attribute_to_props(iconAriaAttributes, 'aria-'),
     };
 
     // Helper to check if objects are empty
@@ -63,7 +63,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -77,7 +77,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}
@@ -103,8 +103,8 @@ export default function Edit({ attributes, setAttributes }) {
                         <TextControl
                             label={__('Icon Additional Class(es)', 'rundizstrap-companion')}
                             value={iconClassName}
-                            onChange={(value) => setAttributes({ iconClassName: rundizstrap_companion_sanitize_html_class_list(value, true) })}
-                            onBlur={() => setAttributes({ iconClassName: rundizstrap_companion_sanitize_html_class_list(iconClassName || '') })}
+                            onChange={(value) => setAttributes({ iconClassName: sanitize_html_class_list(value, true) })}
+                            onBlur={() => setAttributes({ iconClassName: sanitize_html_class_list(iconClassName || '') })}
                             help={__('Add additional classes to the icon span.', 'rundizstrap-companion')}
                         />
                     </ToolsPanelItem>
@@ -115,7 +115,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ iconDataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Icon data attributes', 'rundizstrap-companion') + ' '}
                             value={iconDataAttributes}
                             onChange={(value) => setAttributes({ iconDataAttributes: value })}
@@ -129,7 +129,7 @@ export default function Edit({ attributes, setAttributes }) {
                         onDeselect={() => setAttributes({ iconAriaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Icon aria attributes', 'rundizstrap-companion') + ' '}
                             value={iconAriaAttributes}
                             onChange={(value) => setAttributes({ iconAriaAttributes: value })}

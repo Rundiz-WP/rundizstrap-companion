@@ -18,12 +18,12 @@ import {
     __experimentalToolsPanelItem as ToolsPanelItem
 } from '@wordpress/components';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
 import {
-    rundizstrap_companion_sanitize_html_class,
-    rundizstrap_companion_sanitize_html_class_list,
-} from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+    sanitize_html_class,
+    sanitize_html_class_list,
+} from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Edit({ attributes, setAttributes }) {
@@ -75,9 +75,9 @@ export default function Edit({ attributes, setAttributes }) {
     // Helper to check if objects are empty
     const isObjectEmpty = (obj) => Object.keys(obj || {}).length === 0;
     const sanitizeClassList = (value, keepTrailingSpace = false) =>
-        rundizstrap_companion_sanitize_html_class_list(String(value || ''), keepTrailingSpace);
+        sanitize_html_class_list(String(value || ''), keepTrailingSpace);
     const sanitizeTitleId = (value) =>
-        rundizstrap_companion_sanitize_html_class(String(value || ''));
+        sanitize_html_class(String(value || ''));
 
     return (
         <>
@@ -124,7 +124,7 @@ export default function Edit({ attributes, setAttributes }) {
                             onDeselect={() => setAttributes({ dataAttributes: {} })}
                             isShownByDefault
                         >
-                            <RundizStrapCompanionKeyValueCtrl
+                            <KeyValueCtrl
                                 label={__('Data attributes', 'rundizstrap-companion') + ' '}
                                 value={dataAttributes}
                                 onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -137,7 +137,7 @@ export default function Edit({ attributes, setAttributes }) {
                             onDeselect={() => setAttributes({ ariaAttributes: {} })}
                             isShownByDefault
                         >
-                            <RundizStrapCompanionKeyValueCtrl
+                            <KeyValueCtrl
                                 label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                                 value={ariaAttributes}
                                 onChange={(value) => setAttributes({ ariaAttributes: value })}
@@ -245,7 +245,7 @@ export default function Edit({ attributes, setAttributes }) {
                                     onDeselect={() => setAttributes({ offcanvasHeaderCloseBtnDataAttributes: {} })}
                                     isShownByDefault
                                 >
-                                    <RundizStrapCompanionKeyValueCtrl
+                                    <KeyValueCtrl
                                         label={__('Close button data attributes', 'rundizstrap-companion') + ' '}
                                         value={offcanvasHeaderCloseBtnDataAttributes}
                                         onChange={(value) => setAttributes({ offcanvasHeaderCloseBtnDataAttributes: value })}
@@ -258,7 +258,7 @@ export default function Edit({ attributes, setAttributes }) {
                                     onDeselect={() => setAttributes({ offcanvasHeaderCloseBtnAriaAttributes: {} })}
                                     isShownByDefault
                                 >
-                                    <RundizStrapCompanionKeyValueCtrl
+                                    <KeyValueCtrl
                                         label={__('Close button aria attributes', 'rundizstrap-companion') + ' '}
                                         value={offcanvasHeaderCloseBtnAriaAttributes}
                                         onChange={(value) => setAttributes({ offcanvasHeaderCloseBtnAriaAttributes: value })}

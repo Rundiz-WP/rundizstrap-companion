@@ -28,11 +28,11 @@ import { store as coreDataStore } from '@wordpress/core-data';
 
 import { safeHTML } from '@wordpress/dom';
 
-import RundizStrapCompanionKeyValueCtrl from '../../assets/js/blocks/shared/rundizstrap-companion-keyvalue-control.js';
+import KeyValueCtrl from '../shared/custom-attributes/keyvalue-control.js';
 
-import rundizstrap_companion_attribute_to_props from '../../assets/js/blocks/shared/rundizstrap-companion-attributes.js';
+import attribute_to_props from '../shared/custom-attributes/attributes.js';
 
-import rundizstrap_companion_sanitize_text_field from '../../assets/js/blocks/shared/rundizstrap-companion-sanitize.js';
+import sanitize_text_field from '../shared/custom-attributes/sanitize.js';
 
 
 export default function Edit({ context: { postType }, attributes, setAttributes }) {
@@ -54,7 +54,7 @@ export default function Edit({ context: { postType }, attributes, setAttributes 
     const defaultLabel = (isNext ? __('Next', 'rundizstrap-companion') : __('Previous', 'rundizstrap-companion'));
     const isObjectEmpty = (obj) => Object.keys(obj || {}).length === 0;
     const previewTitle = __('An example title', 'rundizstrap-companion');
-    const sanitizedRel = rundizstrap_companion_sanitize_text_field(rel || '');
+    const sanitizedRel = sanitize_text_field(rel || '');
     const sanitizedPrependTextHtml = safeHTML(prependTextHtml || '');
     const sanitizedAppendTextHtml = safeHTML(appendTextHtml || '');
 
@@ -79,8 +79,8 @@ export default function Edit({ context: { postType }, attributes, setAttributes 
         className: 'post-navigation-link-' + type,
         rel: (sanitizedRel ? sanitizedRel : defaultRel),
         ...(Number.isInteger(tabindex) ? { tabIndex: tabindex } : {}),
-        ...rundizstrap_companion_attribute_to_props(dataAttributes, 'data-'),
-        ...rundizstrap_companion_attribute_to_props(ariaAttributes, 'aria-'),
+        ...attribute_to_props(dataAttributes, 'data-'),
+        ...attribute_to_props(ariaAttributes, 'aria-'),
         onClick: (event) => event.preventDefault(),
     });
 
@@ -198,7 +198,7 @@ export default function Edit({ context: { postType }, attributes, setAttributes 
                         onDeselect={() => setAttributes({ dataAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Data attributes', 'rundizstrap-companion') + ' '}
                             value={dataAttributes}
                             onChange={(value) => setAttributes({ dataAttributes: value })}
@@ -211,7 +211,7 @@ export default function Edit({ context: { postType }, attributes, setAttributes 
                         onDeselect={() => setAttributes({ ariaAttributes: {} })}
                         isShownByDefault
                     >
-                        <RundizStrapCompanionKeyValueCtrl
+                        <KeyValueCtrl
                             label={__('Aria attributes', 'rundizstrap-companion') + ' '}
                             value={ariaAttributes}
                             onChange={(value) => setAttributes({ ariaAttributes: value })}
