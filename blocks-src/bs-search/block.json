@@ -37,7 +37,7 @@
         }
     },
     "category": "widgets",
-    "description": "Display search form in Bootstrap style. This block is in the RundizStrap Companion.",
+    "description": "Display search form in Bootstrap style. Note: The search block in the navbar preview may not display correctly in the editor. Please check the actual result on the front end. This block is in the RundizStrap Companion.",
     "editorScript": "file:./index.js",
     "example": {
         "viewportWidth": 350

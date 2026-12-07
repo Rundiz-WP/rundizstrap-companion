@@ -154,6 +154,7 @@ export default function Edit({attributes, setAttributes}) {
                         <ToggleControl
                             checked={forNavbar}
                             label={__('For navbar', 'rundizstrap-companion')}
+                            help={__('Use inline flex layout for navbars and hide the label.', 'rundizstrap-companion')}
                             onChange={ (value) =>
                                 setAttributes({
                                     forNavbar: value,
