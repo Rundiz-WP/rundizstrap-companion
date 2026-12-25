@@ -15,8 +15,8 @@
 ### Node packages
 * Run command `npm outdated` to check if Node packages is outdated.
 * To update, run command `npm update`.
+    * After updated, the updated files are in **node_modules** folder. They need to moved into assets folder with `npm run build` command.
     * To update package version in code, run command `wpdev writeVersions` and check that all PHP files are still valid syntax by compare to files in folder **.backup**.
-    * To build files into folder **assets** that is ready for publish, run command `npm run build`.
 
 ### Working on blocks.
 * To code on those blocks and see changes, run command `npm run watchBlocks`.
