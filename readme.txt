@@ -5,7 +5,7 @@ Tags: bootstrap
 Tested up to: 7.2
 Requires at least: 6.1
 Requires PHP: 8.0
-Stable Tag: 1.0.6
+Stable Tag: 1.0.7
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -74,6 +74,11 @@ If you have the capability to edit theme options, you can access the help page u
 16. Plugin help page
 
 == Changelog ==
+= 1.0.7 =
+2026-12-29
+
+* Fix navbar active state matching for URLs with percent-encoded characters.
+
 = 1.0.6 =
 2026-12-25
 
