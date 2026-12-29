@@ -297,7 +297,7 @@ if (!class_exists('\\RundizstrapCompanion\\App\\Libraries\\BootstrapNavbarNaviga
         {
             $scheme = (is_ssl() ? 'https' : 'http');
             $host = (isset($_SERVER['HTTP_HOST']) ? sanitize_text_field(wp_unslash($_SERVER['HTTP_HOST'])) : wp_parse_url(home_url(), PHP_URL_HOST));
-            $requestUri = (isset($_SERVER['REQUEST_URI']) ? sanitize_text_field(wp_unslash($_SERVER['REQUEST_URI'])) : '/');
+            $requestUri = (isset($_SERVER['REQUEST_URI']) ? esc_url_raw(wp_unslash($_SERVER['REQUEST_URI'])) : '/');
 
             if (!is_string($host) || '' === $host) {
                 return '';
@@ -429,6 +429,7 @@ if (!class_exists('\\RundizstrapCompanion\\App\\Libraries\\BootstrapNavbarNaviga
             if ('' === $path) {
                 return '';
             }
+            $path = rawurldecode($path);
             return untrailingslashit($path);
         }// normalizePath
 
